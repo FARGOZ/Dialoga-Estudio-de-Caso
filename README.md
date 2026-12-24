@@ -38,9 +38,12 @@ El aprendiz revisa su función y prueba los auriculares. La sala indica quién e
 
 Al abrir un intento disponible, el usuario simulado ve la tarjeta **Atiende la llamada desde tu celular** en la esquina inferior derecha. El código QR permanece visible al desplazarse para consultar el guion. El aprendiz lo escanea con la cámara del celular, ingresa con su cuenta de Dialoga, acepta la grabación y pulsa **Contestar** para hablar y escuchar desde el teléfono en el mismo intento.
 
-![Sala de llamada de Dialoga con el código QR para atender desde el celular.](assets/llamada-desde-el-celular.png)
+<p align="center">
+  <img src="assets/llamada-desde-el-celular.png" width="67%" alt="Sala de llamada de Dialoga con el código QR para atender desde el celular.">
+  <img src="assets/llamada-en-curso-celular.png" width="30%" alt="Llamada en curso en el celular, con un cronómetro y los botones Silenciar y Colgar.">
+</p>
 
-*Captura de una práctica local con cuentas ficticias.*
+*Sala de llamada en el computador y llamada en curso en el celular después de escanear el QR. Capturas de una práctica local con cuentas ficticias.*
 
 ### Cuando la evidencia está incompleta
 
