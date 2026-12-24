@@ -34,6 +34,14 @@ El aprendiz revisa su función y prueba los auriculares. La sala indica quién e
 
 [Ver la preparación del audio](galeria/README.md#prueba-de-auriculares) · [Ver la experiencia móvil](galeria/README.md#vista-móvil)
 
+### Atender desde el celular
+
+Al abrir un intento disponible, el usuario simulado ve la tarjeta **Atiende la llamada desde tu celular** en la esquina inferior derecha. El código QR permanece visible al desplazarse para consultar el guion. El aprendiz lo escanea con la cámara del celular, ingresa con su cuenta de Dialoga, acepta la grabación y pulsa **Contestar** para hablar y escuchar desde el teléfono en el mismo intento.
+
+![Sala de llamada de Dialoga con el código QR para atender desde el celular.](assets/llamada-desde-el-celular.png)
+
+*Captura de una práctica local con cuentas ficticias.*
+
 ### Cuando la evidencia está incompleta
 
 Tras la interrupción, el instructor consulta qué falta, deja una observación e indica cómo repetir el ejercicio. La ruta de recuperación permite documentar el incidente sin convertirlo automáticamente en una calificación de cero.
